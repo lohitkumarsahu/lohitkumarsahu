@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Lohit 👋
 
-<!--
-**lohitkumarsahu/lohitkumarsahu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Digital creator from India, building and learning in public.
 
-Here are some ideas to get you started:
+## About me
+- 🎬 I create digital content and study what makes people stop, watch, and share
+- 🤖 Interested in automation and AI tools that save time and improve quality
+- 📈 Learning affiliate marketing and how online audiences grow
+- 🌱 Currently building in public and documenting what I learn
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I'm exploring
+- Content systems and short-form video
+- Automation for everyday creator workflows
+- AI-assisted research, writing, and design
+
+## Let's connect
+- GitHub: [@lohitkumarsahu](https://github.com/lohitkumarsahu)
+
+> Small steps every day compound into big results.
